@@ -1,0 +1,15 @@
+# Recreates `dev` at main's head if it is deleted (private repos on the free plan
+# can't protect branches). A release PR has just merged dev into main, so nothing is lost.
+name: restore-dev
+on: delete
+permissions:
+  contents: write
+jobs:
+  restore:
+    if: github.event.ref_type == 'branch' && github.event.ref == 'dev'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: git push origin HEAD:refs/heads/dev
