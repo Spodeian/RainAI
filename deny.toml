@@ -27,3 +27,13 @@ exceptions = [
     # Mozilla's root certificate data.
     { crate = "webpki-roots", allow = ["CDLA-Permissive-2.0"] },
 ]
+
+[advisories]
+version = 2
+yanked = "warn"
+# No fixed release was resolvable on 2026-12-06 (spodeian-meta PROGRESS.md, P2b-1). Remove each entry when fixed.
+ignore = [
+    { id = "RUSTSEC-2026-0293", reason = "no fix available yet: Double free / use-after-free in `Consumer::skip` and `Consumer::clear`" },
+    { id = "RUSTSEC-2026-0386", reason = "no fix available yet: `AsyncFd::new` and related constructors violate I/O safety" },
+    { id = "RUSTSEC-2026-0592", reason = "no fix available yet: Stack overflow in `Url::origin()` on nested `blob:` URLs" },
+]
