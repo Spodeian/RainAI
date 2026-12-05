@@ -3926,6 +3926,20 @@ dependencies = [
 ]
 
 [[package]]
+name = "paranoid-android"
+version = "0.2.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "101795d63d371b43e38d6e7254677657be82f17022f7f7893c268f33ac0caadc"
+dependencies = [
+ "lazy_static",
+ "ndk-sys 0.5.0+25.2.9519653",
+ "sharded-slab",
+ "smallvec",
+ "tracing-core",
+ "tracing-subscriber",
+]
+
+[[package]]
 name = "parking"
 version = "2.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -5233,7 +5247,7 @@ dependencies = [
 [[package]]
 name = "sml-runtime"
 version = "0.2.0"
-source = "git+https://github.com/Spodeian/spodeian-core?tag=v3.4.0#afa786e854e46854c12a55e21bbb324f446d0f4a"
+source = "git+https://github.com/Spodeian/spodeian-core?tag=v3.5.1#ecac883ff39ec5f232ad5e02c3c40590f42293f3"
 dependencies = [
  "ahash",
  "byteorder",
@@ -5292,7 +5306,7 @@ dependencies = [
 [[package]]
 name = "spodeian-audio"
 version = "0.1.0"
-source = "git+https://github.com/Spodeian/spodeian-core?tag=v3.4.0#afa786e854e46854c12a55e21bbb324f446d0f4a"
+source = "git+https://github.com/Spodeian/spodeian-core?tag=v3.5.1#ecac883ff39ec5f232ad5e02c3c40590f42293f3"
 dependencies = [
  "serde",
  "thiserror 2.0.20",
@@ -5301,7 +5315,7 @@ dependencies = [
 [[package]]
 name = "spodeian-cache"
 version = "1.3.0"
-source = "git+https://github.com/Spodeian/spodeian-core?tag=v3.4.0#afa786e854e46854c12a55e21bbb324f446d0f4a"
+source = "git+https://github.com/Spodeian/spodeian-core?tag=v3.5.1#ecac883ff39ec5f232ad5e02c3c40590f42293f3"
 dependencies = [
  "base64 0.22.1",
  "js-sys",
@@ -5318,7 +5332,7 @@ dependencies = [
 [[package]]
 name = "spodeian-export"
 version = "2.0.0"
-source = "git+https://github.com/Spodeian/spodeian-core?tag=v3.4.0#afa786e854e46854c12a55e21bbb324f446d0f4a"
+source = "git+https://github.com/Spodeian/spodeian-core?tag=v3.5.1#ecac883ff39ec5f232ad5e02c3c40590f42293f3"
 dependencies = [
  "bson",
  "miniz_oxide",
@@ -5330,15 +5344,15 @@ dependencies = [
 [[package]]
 name = "spodeian-parallel"
 version = "1.0.0"
-source = "git+https://github.com/Spodeian/spodeian-core?tag=v3.4.0#afa786e854e46854c12a55e21bbb324f446d0f4a"
+source = "git+https://github.com/Spodeian/spodeian-core?tag=v3.5.1#ecac883ff39ec5f232ad5e02c3c40590f42293f3"
 dependencies = [
  "rayon",
 ]
 
 [[package]]
 name = "spodeian-persist"
-version = "0.1.2"
-source = "git+https://github.com/Spodeian/spodeian-core?tag=v3.4.0#afa786e854e46854c12a55e21bbb324f446d0f4a"
+version = "0.1.3"
+source = "git+https://github.com/Spodeian/spodeian-core?tag=v3.5.1#ecac883ff39ec5f232ad5e02c3c40590f42293f3"
 dependencies = [
  "js-sys",
  "serde",
@@ -5355,7 +5369,7 @@ dependencies = [
 [[package]]
 name = "spodeian-provenance"
 version = "0.1.0"
-source = "git+https://github.com/Spodeian/spodeian-core?tag=v3.4.0#afa786e854e46854c12a55e21bbb324f446d0f4a"
+source = "git+https://github.com/Spodeian/spodeian-core?tag=v3.5.1#ecac883ff39ec5f232ad5e02c3c40590f42293f3"
 dependencies = [
  "serde",
  "serde_json",
@@ -5364,14 +5378,16 @@ dependencies = [
 
 [[package]]
 name = "spodeian-telemetry"
-version = "1.1.0"
-source = "git+https://github.com/Spodeian/spodeian-core?tag=v3.4.0#afa786e854e46854c12a55e21bbb324f446d0f4a"
+version = "1.2.0"
+source = "git+https://github.com/Spodeian/spodeian-core?tag=v3.5.1#ecac883ff39ec5f232ad5e02c3c40590f42293f3"
 dependencies = [
  "console_error_panic_hook",
  "js-sys",
+ "paranoid-android",
  "serde",
  "serde_json",
  "tracing",
+ "tracing-oslog",
  "tracing-subscriber",
  "tracing-web",
 ]
@@ -5379,7 +5395,7 @@ dependencies = [
 [[package]]
 name = "spodeian-tokens"
 version = "1.1.0"
-source = "git+https://github.com/Spodeian/spodeian-core?tag=v3.4.0#afa786e854e46854c12a55e21bbb324f446d0f4a"
+source = "git+https://github.com/Spodeian/spodeian-core?tag=v3.5.1#ecac883ff39ec5f232ad5e02c3c40590f42293f3"
 dependencies = [
  "serde",
  "serde_json",
@@ -5387,21 +5403,23 @@ dependencies = [
 
 [[package]]
 name = "spodeian-ui"
-version = "1.0.0"
-source = "git+https://github.com/Spodeian/spodeian-core?tag=v3.4.0#afa786e854e46854c12a55e21bbb324f446d0f4a"
+version = "1.0.2"
+source = "git+https://github.com/Spodeian/spodeian-core?tag=v3.5.1#ecac883ff39ec5f232ad5e02c3c40590f42293f3"
 dependencies = [
  "egui",
  "serde",
  "serde_json",
+ "spodeian-persist",
  "spodeian-telemetry",
  "spodeian-tokens",
  "spodeian-web-utils",
+ "web-time",
 ]
 
 [[package]]
 name = "spodeian-web-utils"
-version = "1.1.0"
-source = "git+https://github.com/Spodeian/spodeian-core?tag=v3.4.0#afa786e854e46854c12a55e21bbb324f446d0f4a"
+version = "1.2.0"
+source = "git+https://github.com/Spodeian/spodeian-core?tag=v3.5.1#ecac883ff39ec5f232ad5e02c3c40590f42293f3"
 dependencies = [
  "base64 0.22.1",
  "js-sys",
@@ -6129,6 +6147,18 @@ dependencies = [
  "log",
  "once_cell",
  "tracing-core",
+]
+
+[[package]]
+name = "tracing-oslog"
+version = "0.3.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "d76902d2a8d5f9f55a81155c08971734071968c90f2d9bfe645fe700579b2950"
+dependencies = [
+ "cc",
+ "cfg-if",
+ "tracing-core",
+ "tracing-subscriber",
 ]
 
 [[package]]
