@@ -1,0 +1,22 @@
+# Weekly, grouped, into `dev` (plan section 12.2). spodeian-* and sml-* are moved by the core bump PRs.
+version: 2
+updates:
+  - package-ecosystem: cargo
+    directory: /
+    target-branch: dev
+    schedule:
+      interval: weekly
+    groups:
+      rust-minor-and-patch:
+        update-types: [minor, patch]
+    ignore:
+      - dependency-name: "spodeian-*"
+      - dependency-name: "sml-*"
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: dev
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
